@@ -1,0 +1,63 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+.venv_new/
+.venv_fresh/
+venv/
+env/
+ENV/
+
+# ─── Node / Vite ──────────────────────────────────────────
+node_modules/
+dist/
+.cache/
+*.local
+
+# Vite timestamp cache files
+*.timestamp-*.mjs
+
+# ─── Environment & Secrets ────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ─── Database files ───────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── FAISS index files ────────────────────────────────────
+*.index
+data/faiss_index/
+
+# ─── Docker volumes / build output ────────────────────────
+docker/frontend/
+
+# ─── OS / Editor ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# ─── Logs ─────────────────────────────────────────────────
+*.log
+logs/

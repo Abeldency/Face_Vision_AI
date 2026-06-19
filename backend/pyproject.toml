@@ -1,0 +1,30 @@
+[project]
+name = "facevision-backend"
+version = "0.1.0"
+description = "FastAPI backend for FaceVision AI"
+authors = [{name = "Your Name", email = "you@example.com"}]
+readme = "README.md"
+requires-python = ">=3.11"
+
+# Use an array for dependencies as required by PEP 621
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+    "sqlalchemy>=2.0.23",
+    "alembic>=1.13.1",
+    "pydantic>=2.5.2",
+    "python-jose>=3.3.0",
+    "bcrypt>=4.0.1",
+    "opencv-python>=4.8.1.78",
+    # "torch>=2.2.0",
+    # "torchvision>=0.17.0",
+    "retinaface-pytorch>=0.0.5",
+    "insightface>=0.7.3",
+    "faiss-cpu>=1.7.4",
+    "loguru>=0.7.2",
+    "python-multipart>=0.0.6",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
